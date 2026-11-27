@@ -6,6 +6,9 @@ An empty second brain that builds itself. A short interview, then your Claude kn
 - A Notion account
 - A Claude Pro account
 
+## Quickest start
+Copy everything in [START-PROMPT.txt](START-PROMPT.txt) and paste it into a new Claude chat.
+
 ## Install: Claude app or claude.ai
 1. Download [second-brain.zip](https://github.com/Jdsolo123/second-brain-kit/raw/main/second-brain.zip).
 2. In Claude, turn on code execution (Settings > Capabilities).
